@@ -1,0 +1,58 @@
+.sticky-icons {
+  position: fixed;
+  bottom: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.sticky-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  pointer-events: all;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.phone-icon {
+  background: #25b126;
+  color: #fff;
+}
+
+.phone-icon:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 20px rgba(37, 177, 38, 0.4);
+}
+
+.whatsapp-icon {
+  background: #25d366;
+  color: #fff;
+}
+
+.whatsapp-icon:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+@media (max-width: 768px) {
+  .sticky-icons {
+    padding: 0 15px;
+    bottom: 20px;
+  }
+
+  .sticky-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.5rem;
+  }
+}
