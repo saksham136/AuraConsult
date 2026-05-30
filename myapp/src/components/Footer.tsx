@@ -31,7 +31,7 @@ export default function Footer() {
             <div className="contact-info">
               <p><span className="icon">📍</span> Jamui  Bihar , 811307</p>
               <p><span className="icon">📞</span> 7079925297</p>
-              <p><span className="icon">✉️</span> sakshamnitsilchar@gmail.com</p>
+              <p><span className="icon">✉️</span> <a href="mailto:auraaconsult@gmail.com">auraaconsult@gmail.com</a></p>
             </div>
           </div>
         </div>
