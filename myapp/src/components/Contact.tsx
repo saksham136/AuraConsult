@@ -87,6 +87,7 @@ export default function Contact() {
       <div className="contact-container">
         <div className="contact-content">
           <h2>Drop us a line to contact!</h2>
+          <p className="contact-subtext">Have a project in mind or need expert structural advice? Fill out the form below, and our engineering team will get back to you promptly.</p>
           <form className="contact-form" onSubmit={handleSubmit}>
             <input
               type="text"
