@@ -35,7 +35,7 @@ export default function Footer() {
               <p><strong>Regional Presence:</strong> Patna & Munger</p>
               <p><strong>Phone:</strong> +91 74880-89381</p>
               <p><strong>Website:</strong> <a href="https://auraconsult.in">auraconsult.in</a></p>
-              <p><strong>Email:</strong> <a href="mailto:contact@auraconsult.in">contact@auraconsult.in</a></p>
+              <p><strong>Email:</strong> <a href="mailto:auraaconsult@gmail.com">auraaconsult@gmail.com</a></p>
             </div>
           </div>
         </div>

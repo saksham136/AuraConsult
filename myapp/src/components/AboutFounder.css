@@ -1,0 +1,128 @@
+.founder {
+  padding: 5rem 1rem;
+  background: linear-gradient(180deg, #fafafa 0%, #f3f6fb 100%);
+  color: #111;
+}
+
+.founder-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+}
+
+.founder-header {
+  text-align: center;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.founder-label {
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  color: #717171;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.founder-header h2 {
+  font-size: clamp(2.6rem, 4vw, 3.6rem);
+  margin: 0;
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+}
+
+.founder-intro {
+  max-width: 780px;
+  margin: 0 auto;
+  line-height: 1.85;
+  color: #3d3d3d;
+  font-size: 1rem;
+}
+
+.founder-body {
+  display: grid;
+  gap: 1.5rem;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.founder-body h3 {
+  margin: 0;
+  font-size: clamp(1.65rem, 2.75vw, 2.4rem);
+  color: #111;
+}
+
+.founder-body p {
+  margin: 0;
+  line-height: 1.9;
+  color: #444;
+  font-size: 1rem;
+}
+
+.founder-body strong {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: #111;
+}
+
+.founder-quote {
+  margin: 0;
+  padding: 1.5rem 1.5rem 1.5rem 2rem;
+  border-left: 5px solid #4f73ff;
+  background: #f2f6ff;
+  color: #1f2b45;
+  font-size: 1.03rem;
+  line-height: 1.85;
+  border-radius: 16px;
+  font-style: italic;
+}
+
+.founder-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(79, 115, 255, 0.08);
+  border: 1px solid rgba(79, 115, 255, 0.15);
+}
+
+.founder-badge img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.founder-badge span {
+  color: #33415f;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 920px) {
+  .founder-body {
+    grid-template-columns: 1fr;
+    padding: 3rem;
+  }
+}
+
+@media (max-width: 620px) {
+  .founder {
+    padding: 3rem 1rem;
+  }
+
+  .founder-header h2 {
+    font-size: 2.4rem;
+  }
+
+  .founder-body {
+    padding: 1.75rem 1.5rem;
+  }
+}

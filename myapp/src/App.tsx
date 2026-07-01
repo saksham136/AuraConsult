@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Services from './components/Services'
+import AboutFounder from './components/AboutFounder'
 import Gallery from './components/Gallery'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -16,6 +17,7 @@ function App() {
       <Hero />
       <About />
       <Services />
+      <AboutFounder />
       <Gallery />
       <Contact />
       <Footer />

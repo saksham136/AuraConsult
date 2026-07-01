@@ -1,23 +1,26 @@
 import './Gallery.css';
+import architecturalDrawingImg from '../assets/arcthitectural drawing.png';
+import structuralAuditImg from '../assets/sutructural audit.png';
+import engineeringExecutionImg from '../assets/ENGINEERING EXECUTION.png';
 
 const galleryItems = [
   {
     id: 1,
     title: 'Project Site Survey',
     description: 'A detailed site assessment for planning and structural feasibility.',
-    image: 'https://via.placeholder.com/400x300?text=Site+Survey'
+    image: structuralAuditImg
   },
   {
     id: 2,
     title: 'Design Visualization',
     description: 'Architectural and structural visuals that bring your project concept to life.',
-    image: 'https://via.placeholder.com/400x300?text=Design+Visualization'
+    image: architecturalDrawingImg
   },
   {
     id: 3,
     title: 'Engineering Execution',
     description: 'Real-world execution support for construction, retrofitting, and auditing.',
-    image: 'https://via.placeholder.com/400x300?text=Engineering+Execution'
+    image: engineeringExecutionImg
   }
 ];
 
